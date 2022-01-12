@@ -1,11 +1,11 @@
 ### Summary
-Here you will find the features provided by the calculator.
+Here you will find the features of the calculator application.
 ### Detailed Overview
 You can use the calculator to: 
 * Add 
 * Subtract 
 * Divide
-* Multiply numbers. 
+* Multiply 
 
 The calculator app comes in many different versions, depending on your needs:
 - Basic 
